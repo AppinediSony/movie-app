@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MoodMovieApp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Movies Mood Explorer</h1>
+
+  <div class="selectors">
+    <label for="industry">Select Industry:</label>
+    <select id="industry">
+      <option value="" disabled selected>Select Industry</option>
+      <option value="bollywood">Bollywood</option>
+      <option value="south">South</option>
+      <option value="hollywood">Hollywood</option>
+    </select>
+
+    <label for="mood">Select Mood:</label>
+    <select id="mood">
+      <option value="" disabled selected>Select Mood</option>
+      <option value="happy">Happy</option>
+      <option value="romantic">Romantic</option>
+      <option value="action">Action</option>
+      <option value="thriller">Thriller</option>
+    </select>
+
+    <button id="showBtn">Recommend Movies</button>
+  </div>
+
+  <div id="movies-container" class="movies-container"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+

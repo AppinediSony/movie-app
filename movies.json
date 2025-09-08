@@ -1,0 +1,59 @@
+{
+  "bollywood": {
+    "happy": [
+      {"title": "3 Idiots", "poster": "https://upload.wikimedia.org/wikipedia/en/d/df/3_idiots_poster.jpg"},
+      {"title": "Chhichhore", "poster": "https://m.media-amazon.com/images/M/MV5BMjFkYThiNDMtMmFhYS00ZjQ5LWJjZjMtZmQ3ODAxYmIwM2RlXkEyXkFqcGc@._V1_.jpg"},
+      {"title": "Munna Bhai M.B.B.S.", "poster": "https://m.media-amazon.com/images/M/MV5BMDE3ZDYzZDctOWJiYS00MTE5LTk0NzgtOThhZTRmZDQ2ZmFjXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"},
+      {"title": "PK", "poster": "https://m.media-amazon.com/images/M/MV5BMTYzOTE2NjkxN15BMl5BanBnXkFtZTgwMDgzMTg0MzE@._V1_FMjpg_UX1000_.jpg"}
+    ],
+    "romantic": [
+      {"title": "Dilwale Dulhania Le Jayenge", "poster": "https://m.media-amazon.com/images/M/MV5BNDYzNDczNzE0MV5BMl5BanBnXkFtZTcwMzMzODc0MQ@@._V1_.jpg"},
+      {"title": "Jab We Met", "poster": "https://m.media-amazon.com/images/M/MV5BYmEyMmYyOTgtM2I0My00M2QyLWJhYTYtNmNhOGYzMzQwMjVhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"},
+      {"title": "Kabir Singh", "poster": "https://m.media-amazon.com/images/M/MV5BOTQyOWNhOTktODlmNy00NDVkLWE4MTAtYjZlMTg5MzA4ZWY0XkEyXkFqcGc@._V1_.jpg"},
+      {"title": "Ae Dil Hai Mushkil", "poster": "https://upload.wikimedia.org/wikipedia/en/thumb/e/ec/Ae_Dil_Hai_Mushkil.jpg/250px-Ae_Dil_Hai_Mushkil.jpg"}
+    ],
+    "action": [
+      {"title": "War", "poster": "https://m.media-amazon.com/images/M/MV5BY2U0MGFkNzctOGI5OC00MzhhLWExYTctZjE5YjY3MzcwYjMzXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"},
+      {"title": "Bang Bang!", "poster": "https://m.media-amazon.com/images/M/MV5BNDk0MzE4NTI5Nl5BMl5BanBnXkFtZTgwNzE1OTcyMjE@._V1_.jpg"},
+      {"title": "Dhoom 3", "poster": "https://upload.wikimedia.org/wikipedia/en/f/f1/Dhoom_3_Film_Poster.jpg"},
+      {"title": "Raees", "poster": "https://m.media-amazon.com/images/I/71AKmcz-8JL._UF1000,1000_QL80_.jpg"}
+    ],
+    "thriller": [
+      {"title": "Andhadhun", "poster": "https://m.media-amazon.com/images/S/pv-target-images/ed4e5b34f7743f959de5f57205faa8f8d218fe602bce1062baa850c8645011e0.jpg"},
+      {"title": "Kahaani", "poster": "https://upload.wikimedia.org/wikipedia/en/f/f2/Kahaani_poster.jpg"},
+      {"title": "A Wednesday!", "poster": "https://m.media-amazon.com/images/M/MV5BMjNhOGI3NmQtODJmNy00MWM5LWIzYmMtZWEwZDkwMWUwZGZlXkEyXkFqcGc@._V1_.jpg"},
+      {"title": "Talaash", "poster": "https://upload.wikimedia.org/wikipedia/en/f/f3/Talaash_poster.jpg"}
+    ]
+  },
+  "south": {
+    "happy": [
+      {"title": "Good Night", "poster": "https://m.media-amazon.com/images/S/pv-target-images/29c55aa980639b2ff4cb59682b98b7b0ecf3c1c151fae56bdca5e03ef91165c1.jpg"},
+      {"title": "Nuvvu Naaku Nachav", "poster": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm9kvUGuU-DQbS1NQqgP9rT4k3_wKlQC__9A&s"},
+      {"title": "Premalu", "poster": "https://m.media-amazon.com/images/M/MV5BZmYzYjA5OTktNTJlMy00NmU2LTk0M2ItOTc2NDlhOTI1ODAzXkEyXkFqcGc@._V1_.jpg"},
+      {"title": "Jathi Ratnalu", "poster": "https://assets.voxcinemas.com/posters/P_HO00008360.jpg"}
+    ],
+    "romantic": [
+      {"title": "Raja Rani", "poster": "https://m.media-amazon.com/images/S/pv-target-images/dffad0e848a34c55e7bf6f8673027c9e5a85ca0d56591cd83f51ae4bde4d9735.jpg"},
+      {"title": "Hridayam", "poster": "https://xstreamcp-assets-msp.streamready.in/assets/HOTSTAR_DTH/MOVIE/65207caf06389003a20d56b5/images/1115466-v-6c7716c884a1"},
+      {"title": "Tholi Prema", "poster": "https://images.jdmagicbox.com/comp/jd_social/news/2018aug13/image-369092-5ese76r00r.jpg"},
+      {"title": "Geethanjali", "poster": "https://images.filmibeat.com/img/popcorn/movie_posters/geethanjali-.jpg"}
+    ],
+    "action": [
+      {"title": "KGF Chapter 1", "poster": "https://m.media-amazon.com/images/M/MV5BM2M0YmIxNzItOWI4My00MmQzLWE0NGYtZTM3NjllNjIwZjc5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"},
+      {"title": "Baahubali: The Beginning", "poster": "https://m.media-amazon.com/images/M/MV5BM2YxZThhZmEtYzM0Yi00OWYxLWI4NGYtM2Y2ZDNmOGE0ZWQzXkEyXkFqcGc@._V1_.jpg"},
+      {"title": "Pushpa", "poster": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/pushpa--the-rise-et00129538-08-12-2021-01-21-46.jpg"},
+      {"title": "Master", "poster": "https://images.livemint.com/img/2020/12/28/600x338/master_1609137884180_1609137895475.jpg"}
+    ],
+    "thriller": [
+      {"title": "Drishyam", "poster": "https://m.media-amazon.com/images/M/MV5BMTU5MjE1NTExMF5BMl5BanBnXkFtZTgwODA4NjcxMjE@._V1_.jpg"},
+      {"title": "Ratsasan", "poster": "https://filmfreeway-production-storage-01-connector.filmfreeway.com/attachments/files/004/172/408/original/ratsasan_ver4.jpg?1566903233"},
+      {"title": "Vikram Vedha", "poster": "https://img.etimg.com/thumb/width-1200,height-1200,imgsize-134620,resizemode-75,msid-94647068/magazines/panache/vikram-vedha-experiences-a-45-drop-in-profits-on-monday.jpg"},
+      {"title": "Kshanam", "poster": "https://images.zoomnews.com/thumb/msid-151131388,width-1280,height-720,resizemode-75/151131388.jpg"}
+    ]
+  }
+}
+
+
+
+
+
